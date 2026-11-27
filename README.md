@@ -47,14 +47,14 @@ The skill is auto-discovered by OpenCode from two locations. Pick one:
 ```bash
 mkdir -p ~/.config/opencode/skills/karpathy-guidelines
 curl -o ~/.config/opencode/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-cc/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 ```
 
 **Option B — Agent skills directory (auto-discovered external skills):**
 ```bash
 mkdir -p ~/.agents/skills/karpathy-guidelines
 curl -o ~/.agents/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-cc/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 ```
 
 To also load the guidelines as default instructions in every project, copy them to the global instructions file:
@@ -62,7 +62,7 @@ To also load the guidelines as default instructions in every project, copy them 
 ```bash
 mkdir -p ~/.config/opencode
 curl -o ~/.config/opencode/AGENTS.md \
-  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/AGENTS.md
+  https://raw.githubusercontent.com/chius-cc/andrej-karpathy-skills-opencode/main/AGENTS.md
 ```
 
 If `~/.config/opencode/AGENTS.md` already exists, append this file to it.
@@ -77,11 +77,11 @@ cd your-project
 # 1. Install the skill (auto-discovered by OpenCode)
 mkdir -p .opencode/skills/karpathy-guidelines
 curl -o .opencode/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-cc/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 
 # 2. Install the instructions (auto-loaded from the project root)
 curl -o AGENTS.md \
-  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/AGENTS.md
+  https://raw.githubusercontent.com/chius-cc/andrej-karpathy-skills-opencode/main/AGENTS.md
 ```
 
 If the project already has an `AGENTS.md`, merge these guidelines into that file. OpenCode also loads any `AGENTS.md` between the current directory and the project root, and combines them as written.
