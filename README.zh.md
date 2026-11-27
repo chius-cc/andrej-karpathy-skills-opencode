@@ -47,14 +47,14 @@ OpenCode 会自动从以下两个位置发现技能，任选其一：
 ```bash
 mkdir -p ~/.config/opencode/skills/karpathy-guidelines
 curl -o ~/.config/opencode/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-me/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 ```
 
 **方式 B — Agent 技能目录（自动发现的外部技能）：**
 ```bash
 mkdir -p ~/.agents/skills/karpathy-guidelines
 curl -o ~/.agents/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-me/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 ```
 
 如果想在每个项目中默认加载指南，把它复制到全局指令文件：
@@ -62,7 +62,7 @@ curl -o ~/.agents/skills/karpathy-guidelines/SKILL.md \
 ```bash
 mkdir -p ~/.config/opencode
 curl -o ~/.config/opencode/AGENTS.md \
-  https://raw.githubusercontent.com/chius-me/andrej-karpathy-skills-opencode/main/AGENTS.md
+  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/AGENTS.md
 ```
 
 如果 `~/.config/opencode/AGENTS.md` 已经存在，把这份内容追加进去。
@@ -77,11 +77,11 @@ cd your-project
 # 1. 安装技能（OpenCode 自动发现）
 mkdir -p .opencode/skills/karpathy-guidelines
 curl -o .opencode/skills/karpathy-guidelines/SKILL.md \
-  https://raw.githubusercontent.com/chius-me/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
+  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/.opencode/skills/karpathy-guidelines/SKILL.md
 
 # 2. 安装指令（从项目根目录自动加载）
 curl -o AGENTS.md \
-  https://raw.githubusercontent.com/chius-me/andrej-karpathy-skills-opencode/main/AGENTS.md
+  https://raw.githubusercontent.com/chius-n/andrej-karpathy-skills-opencode/main/AGENTS.md
 ```
 
 如果项目里已经有 `AGENTS.md`，把这些指南合并进该文件。当前目录到项目根之间的每一层 `AGENTS.md` 也会被加载，并按原文合并。
